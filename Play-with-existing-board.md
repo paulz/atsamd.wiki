@@ -1,6 +1,12 @@
-# Boards by level
+# Working with existing boards
 
-## 🎮 No soldering
+Most of these boards are pretty cheap, starting under $10. It shouldn't be cost-prohibitive to work with them.
+
+## Boards by level
+
+We've grouped the boards by level of soldering skill required.
+
+### 🎮 No soldering
 
 [Adafruit Neo Trinkey](https://www.adafruit.com/product/4870)
 
