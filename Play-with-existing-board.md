@@ -4,7 +4,7 @@ Most of these boards are pretty cheap, starting under $10. It shouldn't be cost-
 
 ## Boards by level
 
-We've grouped the boards by level of soldering skill required.
+All of these boards do similar things, so if you don't want to solder, you won't have to. We've grouped the boards by level of soldering skill required.
 
 ### 🎮 No soldering
 
