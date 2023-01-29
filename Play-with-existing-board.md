@@ -18,6 +18,9 @@ All of these boards do similar things, so if you don't want to solder, you won't
 </video>
 
 #### Adafruit QT Py
+[Adafruit QT Py](https://www.adafruit.com/product/4900)
+
+<img src="https://cdn-shop.adafruit.com/145x109/4900-12.jpg"/>
 
 ##### Stemma QT Cable
 
