@@ -4,7 +4,10 @@ Double click the button on the NeoTrinkey board and it turns all LED first red t
 
 2. Run this command
 
+
+
 As described in README: https://github.com/paulz/atsamd/tree/master/boards/neo_trinkey
 ```
+cd ../boards/neo_trinkey
 cargo hf2 --release --example usb_morse --features usb,leds
 ```
