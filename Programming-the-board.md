@@ -11,3 +11,10 @@ As described in README: https://github.com/paulz/atsamd/tree/master/boards/neo_t
 cd ../boards/neo_trinkey
 cargo hf2 --release --example usb_morse --features usb,leds
 ```
+
+
+3. Connect to the board via USB:
+
+```
+screen /dev/cu.usbmodemTRINKEY_MORSE1
+```
